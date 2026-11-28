@@ -16,24 +16,24 @@
     .c9{animation:power-on 1.00s ease-out both, wave 4.00s linear infinite;animation-delay:0.45s, 3.53s;opacity:.14}
     .c10{animation:power-on 1.00s ease-out both, wave 4.00s linear infinite;animation-delay:0.50s, 3.75s;opacity:.14}
     @keyframes fall{0%{transform:translateY(-6px);opacity:0}12%{opacity:1}80%{opacity:.8}100%{transform:translateY(101.2px);opacity:0}}
-    .f0{animation:fall 4.0s linear infinite;animation-delay:-0.0s}
-    .f1{animation:fall 4.8s linear infinite;animation-delay:-0.7s}
-    .f2{animation:fall 5.6s linear infinite;animation-delay:-1.4s}
-    .f3{animation:fall 6.4s linear infinite;animation-delay:-2.1s}
-    .f4{animation:fall 7.2s linear infinite;animation-delay:-2.8s}
-    .f5{animation:fall 4.0s linear infinite;animation-delay:-3.5s}
-    .f6{animation:fall 4.8s linear infinite;animation-delay:-4.2s}
-    .f7{animation:fall 5.6s linear infinite;animation-delay:-4.9s}
-    .f8{animation:fall 6.4s linear infinite;animation-delay:-5.6s}
-    .f9{animation:fall 7.2s linear infinite;animation-delay:-6.3s}
-    .f10{animation:fall 4.0s linear infinite;animation-delay:-3.0s}
-    .f11{animation:fall 4.8s linear infinite;animation-delay:-2.9s}
-    .f12{animation:fall 5.6s linear infinite;animation-delay:-2.8s}
-    .f13{animation:fall 6.4s linear infinite;animation-delay:-2.7s}
-    .f14{animation:fall 7.2s linear infinite;animation-delay:-2.6s}
-    .f15{animation:fall 4.0s linear infinite;animation-delay:-2.5s}
-    .f16{animation:fall 4.8s linear infinite;animation-delay:-1.6s}
-    .f17{animation:fall 5.6s linear infinite;animation-delay:-0.7s}
+    .f0{transform-box:fill-box;transform-origin:center;animation:fall 4.0s linear infinite;animation-delay:-0.0s}
+    .f1{transform-box:fill-box;transform-origin:center;animation:fall 4.8s linear infinite;animation-delay:-0.7s}
+    .f2{transform-box:fill-box;transform-origin:center;animation:fall 5.6s linear infinite;animation-delay:-1.4s}
+    .f3{transform-box:fill-box;transform-origin:center;animation:fall 6.4s linear infinite;animation-delay:-2.1s}
+    .f4{transform-box:fill-box;transform-origin:center;animation:fall 7.2s linear infinite;animation-delay:-2.8s}
+    .f5{transform-box:fill-box;transform-origin:center;animation:fall 4.0s linear infinite;animation-delay:-3.5s}
+    .f6{transform-box:fill-box;transform-origin:center;animation:fall 4.8s linear infinite;animation-delay:-4.2s}
+    .f7{transform-box:fill-box;transform-origin:center;animation:fall 5.6s linear infinite;animation-delay:-4.9s}
+    .f8{transform-box:fill-box;transform-origin:center;animation:fall 6.4s linear infinite;animation-delay:-5.6s}
+    .f9{transform-box:fill-box;transform-origin:center;animation:fall 7.2s linear infinite;animation-delay:-6.3s}
+    .f10{transform-box:fill-box;transform-origin:center;animation:fall 4.0s linear infinite;animation-delay:-3.0s}
+    .f11{transform-box:fill-box;transform-origin:center;animation:fall 4.8s linear infinite;animation-delay:-2.9s}
+    .f12{transform-box:fill-box;transform-origin:center;animation:fall 5.6s linear infinite;animation-delay:-2.8s}
+    .f13{transform-box:fill-box;transform-origin:center;animation:fall 6.4s linear infinite;animation-delay:-2.7s}
+    .f14{transform-box:fill-box;transform-origin:center;animation:fall 7.2s linear infinite;animation-delay:-2.6s}
+    .f15{transform-box:fill-box;transform-origin:center;animation:fall 4.0s linear infinite;animation-delay:-2.5s}
+    .f16{transform-box:fill-box;transform-origin:center;animation:fall 4.8s linear infinite;animation-delay:-1.6s}
+    .f17{transform-box:fill-box;transform-origin:center;animation:fall 5.6s linear infinite;animation-delay:-0.7s}
   </style>
   <circle class="c0" cx="257.1" cy="26.6" r="2.6" fill="#f1b014"/>
   <circle class="c0" cx="257.1" cy="33.6" r="2.6" fill="#f1b014"/>

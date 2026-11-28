@@ -29,6 +29,8 @@
     @keyframes caret{0%,49%{opacity:1}50%,100%{opacity:0}}
     @keyframes eq-in{from{transform:scaleY(.35);opacity:0}to{opacity:1}}
     @keyframes breathe{0%,100%{opacity:1}50%{opacity:.55}}
+    @keyframes arm-in{from{transform:translateY(-7px)}to{transform:translateY(0)}}
+    .arm{animation:arm-in .6s ease-out .95s both}
     .pulse{animation:breathe 2.4s ease-in-out infinite}
     @keyframes vinyl-in{from{opacity:0;transform:rotate(-140deg) scale(.6)}to{opacity:1}}
     .disc{transform-box:fill-box;transform-origin:center;animation:vinyl-in .8s ease-out both, spin 9s linear infinite;animation-delay:0s, .8s}
@@ -49,6 +51,12 @@
     <circle cx="135" cy="102" r="18" fill="#f1b014" stroke="#eef3fa" stroke-width="3"/>
     <path d="M 135 102 m -7 0 l 5 -10 l 10 0 l 5 10 l -5 10 l -10 0 z" fill="#102948"/>
     <circle cx="135" cy="102" r="3" fill="#102948"/>
+  </g>
+  <g class="arm">
+    <circle cx="232" cy="30" r="5" fill="#102948" stroke="#eef3fa" stroke-width="2"/>
+    <line x1="232" y1="30" x2="168" y2="77" stroke="#eef3fa" stroke-width="4"/>
+    <rect x="158" y="74" width="14" height="9" fill="#102948" stroke="#eef3fa" stroke-width="2"/>
+    <line x1="164" y1="83" x2="164" y2="89" stroke="#eef3fa" stroke-width="2"/>
   </g>
   <text x="240" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#eef3fa">Kaze no Toori Michi</text>
   <text x="240" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Shinkai Makoto · Kaze Tachinu OST</text>
