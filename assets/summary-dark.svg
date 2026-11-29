@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="856" height="340" viewBox="0 0 856 340" role="img" aria-label="languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="526" viewBox="0 0 856 526" role="img" aria-label="languages">
 <g transform="translate(0,0)">
-  <rect x="4" y="4" width="852" height="336" fill="#eef3fa"/>
-  <rect x="0" y="0" width="852" height="336" fill="#102948" stroke="#eef3fa" stroke-width="3"/>
+  <rect x="4" y="4" width="852" height="522" fill="#eef3fa"/>
+  <rect x="0" y="0" width="852" height="522" fill="#102948" stroke="#eef3fa" stroke-width="3"/>
   <rect x="0" y="0" width="852" height="38" fill="#f1b014"/>
   <line x1="0" y1="38" x2="852" y2="38" stroke="#eef3fa" stroke-width="3"/>
   <text x="22" y="24" font-family="Georgia,'Times New Roman',serif" font-size="12" font-weight="700" fill="#102948">LANGUAGES</text>
   <path d="M 820 9 L 821 16 L 827 12 L 823 18 L 830 19 L 823 20 L 827 26 L 821 22 L 820 29 L 819 22 L 813 26 L 817 20 L 810 19 L 817 18 L 813 12 L 819 16 Z" fill="#102948"/>
-  <line x1="10.0" y1="0" x2="10.0" y2="336" stroke="#28486b" stroke-width="2"/>
+  <line x1="10.0" y1="0" x2="10.0" y2="522" stroke="#28486b" stroke-width="2"/>
   <circle cx="10.0" cy="14.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="42.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="70.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
@@ -19,32 +19,56 @@
   <circle cx="10.0" cy="266.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="294.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="322.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="350.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="378.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="406.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="434.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="462.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="490.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <text x="22" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">JavaScript</text>
-  <text x="830" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">47%</text>
+  <text x="830" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">48%</text>
   <rect x="22" y="88" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
-  <rect x="25" y="91" width="379" height="10" fill="#f1b014"/>
+  <rect x="25" y="91" width="382" height="10" fill="#f1b014"/>
   <rect class="ink0" x="22" y="86" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <text x="22" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">HTML</text>
-  <text x="830" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">33%</text>
+  <text x="830" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">27%</text>
   <rect x="22" y="150" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
-  <rect x="25" y="153" width="266" height="10" fill="#f1b014"/>
+  <rect x="25" y="153" width="218" height="10" fill="#f1b014"/>
   <rect class="ink1" x="22" y="148" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <text x="22" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Python</text>
-  <text x="830" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">20%</text>
+  <text x="830" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">17%</text>
   <rect x="22" y="212" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
-  <rect x="25" y="215" width="157" height="10" fill="#f1b014"/>
+  <rect x="25" y="215" width="137" height="10" fill="#f1b014"/>
   <rect class="ink2" x="22" y="210" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
-  <text x="22" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Shell</text>
-  <text x="830" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">0.0%</text>
+  <text x="22" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">TypeScript</text>
+  <text x="830" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">4.6%</text>
   <rect x="22" y="274" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
-  <rect x="25" y="277" width="1" height="10" fill="#f1b014"/>
+  <rect x="25" y="277" width="37" height="10" fill="#f1b014"/>
   <rect class="ink3" x="22" y="272" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
+  <text x="22" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Svelte</text>
+  <text x="830" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">2.4%</text>
+  <rect x="22" y="336" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
+  <rect x="25" y="339" width="19" height="10" fill="#f1b014"/>
+  <rect class="ink4" x="22" y="334" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
+  <text x="22" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">CSS</text>
+  <text x="830" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">1.1%</text>
+  <rect x="22" y="398" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
+  <rect x="25" y="401" width="9" height="10" fill="#f1b014"/>
+  <rect class="ink5" x="22" y="396" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
+  <text x="22" y="452" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Shell</text>
+  <text x="830" y="452" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">0.0%</text>
+  <rect x="22" y="460" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
+  <rect x="25" y="463" width="1" height="10" fill="#f1b014"/>
+  <rect class="ink6" x="22" y="458" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <style>
     @keyframes inkScan{0%{transform:translateX(0);opacity:0}10%{opacity:.85}90%{opacity:.85}100%{transform:translateX(806px);opacity:0}}
     .ink0{animation:inkScan 20s linear infinite;animation-delay:-0.0s}
     .ink1{animation:inkScan 20s linear infinite;animation-delay:-3.5s}
     .ink2{animation:inkScan 20s linear infinite;animation-delay:-7.0s}
     .ink3{animation:inkScan 20s linear infinite;animation-delay:-10.5s}
+    .ink4{animation:inkScan 20s linear infinite;animation-delay:-14.0s}
+    .ink5{animation:inkScan 20s linear infinite;animation-delay:-17.5s}
+    .ink6{animation:inkScan 20s linear infinite;animation-delay:-21.0s}
   </style>
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
@@ -52,7 +76,7 @@
       <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0.9 0.9 0 0"/>
     </filter>
   </defs>
-  <rect x="0" y="0" width="856" height="336" filter="url(#grain)" opacity="0.06"/>
+  <rect x="0" y="0" width="856" height="522" filter="url(#grain)" opacity="0.06"/>
 
 </g>
 </svg>
