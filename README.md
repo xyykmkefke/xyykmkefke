@@ -22,7 +22,7 @@
 
 
 <p>
-<a href="https://bgm.tv/subject/23014">
+<a href="https://youtu.be/MTPiaDzacSI">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now_playing-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/now_playing-light.svg">
