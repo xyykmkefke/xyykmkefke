@@ -3,12 +3,14 @@
   <rect x="0" y="0" width="852" height="44" fill="#102948" stroke="#eef3fa" stroke-width="3"/>
   <rect x="0" y="0" width="56" height="44" fill="#f1b014"/>
   <style>
-    @keyframes pg0{0%,32%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-5px)}}
-    @keyframes pg1{0%,32%{opacity:0;transform:translateY(-5px)}33%,65%{opacity:1;transform:translateY(0)}66%,100%{opacity:0;transform:translateY(-5px)}}
-    @keyframes pg2{0%,65%{opacity:0;transform:translateY(-5px)}66%,100%{opacity:1;transform:translateY(0)}}
-    .pg0{animation:pg0 15s linear infinite}
-    .pg1{animation:pg1 15s linear infinite}
-    .pg2{animation:pg2 15s linear infinite}
+    @keyframes ic0{0%,23%{opacity:1}25%,100%{opacity:0}}
+    @keyframes ic1{0%,23%{opacity:0}25%,48%{opacity:1}50%,100%{opacity:0}}
+    @keyframes ic2{0%,48%{opacity:0}50%,73%{opacity:1}75%,100%{opacity:0}}
+    @keyframes ic3{0%,73%{opacity:0}75%,100%{opacity:1}}
+    .ic0{animation:ic0 20s linear infinite}
+    .ic1{animation:ic1 20s linear infinite}
+    .ic2{animation:ic2 20s linear infinite}
+    .ic3{animation:ic3 20s linear infinite}
     @keyframes q0{0%,22%{opacity:1}25%,100%{opacity:.18}}
     @keyframes q1{0%,22%{opacity:.18}25%,47%{opacity:1}50%,100%{opacity:.18}}
     @keyframes q2{0%,47%{opacity:.18}50%,72%{opacity:1}75%,100%{opacity:.18}}
@@ -18,13 +20,10 @@
     .q2{animation:q2 8s linear infinite}
     .q3{animation:q3 8s linear infinite}
   </style>
-  <line x1="8.0" y1="8.0" x2="18.0" y2="8.0" stroke="#102948" stroke-width="1.5"/>
-  <line x1="8.0" y1="8.0" x2="8.0" y2="18.0" stroke="#102948" stroke-width="1.5"/>
-  <line x1="8.0" y1="36.0" x2="18.0" y2="36.0" stroke="#102948" stroke-width="1.5"/>
-  <line x1="8.0" y1="36.0" x2="8.0" y2="26.0" stroke="#102948" stroke-width="1.5"/>
-  <text class="pg0" x="28" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#102948">01</text>
-  <text class="pg1" x="28" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#102948">02</text>
-  <text class="pg2" x="28" y="28" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#102948">03</text>
+  <g class="ic0" fill="none" stroke="#102948" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="23.5" y="8" width="9" height="14" rx="4.5" fill="#102948" stroke="none"/><line x1="26" y1="12" x2="30" y2="12" stroke="#f1b014" stroke-width="1"/><line x1="26" y1="16" x2="30" y2="16" stroke="#f1b014" stroke-width="1"/><path d="M18.5 19a9.5 9.5 0 0 0 19 0" fill="none"/><line x1="28" y1="28.5" x2="28" y2="34"/><line x1="22.5" y1="34.5" x2="33.5" y2="34.5"/></g>
+  <g class="ic1" fill="none" stroke="#102948" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><g fill="#102948" stroke="none"><circle cx="20.5" cy="30" r="6.5"/><circle cx="27" cy="25.5" r="4"/><path d="M30 22 L39.5 8.5 L42.5 10.5 L33 24 Z"/><rect x="38" y="6" width="6" height="4" rx="1" transform="rotate(-38 41 8)"/></g><line x1="21" y1="33" x2="27" y2="23" stroke="#f1b014" stroke-width="1.4"/></g>
+  <g class="ic2" fill="none" stroke="#102948" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="29" r="7" fill="none" stroke="#102948" stroke-width="1.8"/><circle cx="28" cy="29" r="2" fill="#102948"/><ellipse cx="16.5" cy="14" rx="6" ry="1.8" fill="#102948" transform="rotate(-15 16.5 14)"/><line x1="20" y1="16" x2="25" y2="24" stroke="#102948" stroke-width="1.8"/><ellipse cx="39.5" cy="15" rx="6" ry="1.8" fill="#102948" transform="rotate(15 39.5 15)"/><line x1="36" y1="17" x2="31" y2="24" stroke="#102948" stroke-width="1.8"/></g>
+  <g class="ic3" fill="none" stroke="#102948" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><g fill="#102948" stroke="none"><ellipse cx="13" cy="28" rx="8" ry="6"/><path d="M19 25 L45 18 L46 21.5 L20 28.5 Z"/><rect x="43.5" y="13.5" width="4" height="9" rx="1" transform="rotate(14 45.5 18)"/></g><line x1="10" y1="31" x2="20" y2="25" stroke="#f1b014" stroke-width="1.4"/></g>
   <text x="72" y="21" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#eef3fa">SHIPPING</text>
   <text x="72" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a8b8cf">VOL. 01 / 2026.11</text>
   <style>
