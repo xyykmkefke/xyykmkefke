@@ -93,7 +93,14 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 
 <p><br></p>
 
-<p><sub><strong>AT A GLANCE</strong></sub></p>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/index_glance-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/index_glance-light.svg">
+  <img alt="section index: at a glance" src="assets/index_glance-dark.svg">
+</picture>
+</p>
+
 
 <p>
 <picture>
@@ -152,7 +159,14 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 
 <p><br></p>
 
-<p><sub><strong>SHIPPING</strong></sub></p>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/index_shipping-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/index_shipping-light.svg">
+  <img alt="section index: shipping" src="assets/index_shipping-dark.svg">
+</picture>
+</p>
+
 
 **Repositories:** <kbd>[.github](https://github.com/xyykmkefke/.github)</kbd> <kbd>[neon-four2](https://github.com/xyykmkefke/neon-four2)</kbd> <kbd>[light-novel-library](https://github.com/xyykmkefke/light-novel-library)</kbd> <kbd>[galgame-library](https://github.com/xyykmkefke/galgame-library)</kbd> <kbd>[bangumi-anime-library](https://github.com/xyykmkefke/bangumi-anime-library)</kbd>
 
