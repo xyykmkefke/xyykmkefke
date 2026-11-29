@@ -238,6 +238,8 @@ This page is a snapshot, not live data. Dates are as of build time.
 
 Palette: `#102948` navy · `#f1b014` yellow · `#eef3fa` ink · `#6fa3e6` blue.
 
+Section-index glyphs: IconOven (MIT, Appic Marketing), rescaled and recoloured into the yellow block.
+
 ```python
 # the whole page in three calls
 snapshot = load("data/profile.json")
