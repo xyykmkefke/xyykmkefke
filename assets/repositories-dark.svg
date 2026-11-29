@@ -138,6 +138,11 @@
   <circle cx="175.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
   <text x="54" y="730" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Account-wide default community health files</text>
   <style>
+    @keyframes scanMark{0%{transform:translateY(0)}24.17%{transform:translateY(108px)}33.32%{transform:translateY(108px)}40.83%{transform:translateY(244px)}49.99%{transform:translateY(244px)}57.50%{transform:translateY(352px)}66.66%{transform:translateY(352px)}74.17%{transform:translateY(460px)}83.32%{transform:translateY(460px)}90.83%{transform:translateY(568px)}99.99%{transform:translateY(568px)}}
+    .scanMark{animation:scanMark 12s linear infinite}
+  </style>
+  <rect class="scanMark" x="14" y="118" width="5" height="10" fill="#f1b014"/>
+  <style>
     @keyframes projTick{to{transform:translateX(855.1px)}}
     .projTick{animation:projTick 8.0s linear infinite}
   </style>
