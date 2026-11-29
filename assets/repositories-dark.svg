@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="856" height="812" viewBox="0 0 856 812" role="img" aria-label="selected projects">
-  <rect x="4" y="4" width="852" height="808" fill="#eef3fa"/>
-  <rect x="0" y="0" width="852" height="808" fill="#102948" stroke="#eef3fa" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="704" viewBox="0 0 856 704" role="img" aria-label="selected projects">
+  <rect x="4" y="4" width="852" height="700" fill="#eef3fa"/>
+  <rect x="0" y="0" width="852" height="700" fill="#102948" stroke="#eef3fa" stroke-width="3"/>
   <rect x="0" y="0" width="852" height="38" fill="#f1b014"/>
   <line x1="0" y1="38" x2="852" y2="38" stroke="#eef3fa" stroke-width="3"/>
   <text x="22" y="24" font-family="Georgia,'Times New Roman',serif" font-size="12" font-weight="700" fill="#102948">SELECTED PROJECTS</text>
   <path d="M 820 9 L 821 16 L 827 12 L 823 18 L 830 19 L 823 20 L 827 26 L 821 22 L 820 29 L 819 22 L 813 26 L 817 20 L 810 19 L 817 18 L 813 12 L 819 16 Z" fill="#102948"/>
-  <line x1="10.0" y1="0" x2="10.0" y2="808" stroke="#28486b" stroke-width="2"/>
+  <line x1="10.0" y1="0" x2="10.0" y2="700" stroke="#28486b" stroke-width="2"/>
   <circle cx="10.0" cy="14.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="42.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="70.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
@@ -31,28 +31,24 @@
   <circle cx="10.0" cy="630.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="658.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="686.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
-  <circle cx="10.0" cy="714.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
-  <circle cx="10.0" cy="742.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
-  <circle cx="10.0" cy="770.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
-  <circle cx="10.0" cy="798.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <style>
     @keyframes stampPress{0%,4%{transform:scale(1.12);opacity:.65}8%,100%{transform:scale(1);opacity:1}}
     .stampMark{animation:stampPress 12s linear infinite;transform-box:fill-box;transform-origin:center}
   </style>
-  <text x="22" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#a8b8cf">EXPERIMENTS</text>
+  <text x="22" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#a8b8cf">SHELVES</text>
   <rect x="22" y="113" width="20" height="20" fill="none" stroke="#f1b014" stroke-width="1.5"/>
   <text x="32" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f1b014">01</text>
-  <text x="54" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">neon-four2</text>
-  <circle cx="174.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="179.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="184.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="189.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="194.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="199.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="204.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="209.0" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <text x="54" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">NEON FOUR2: reach any target number using exactly four 2s. A</text>
-  <text x="54" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">zero-dependency, single-file puzzle</text>
+  <text x="54" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">bangumi-anime-library</text>
+  <circle cx="297.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="302.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="307.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="312.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="317.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="322.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="327.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="332.2" cy="126" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <text x="54" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Local-first Bangumi anime library: browse, search, and maintain a</text>
+  <text x="54" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">watchlist. The library saves to disk and works offline.</text>
   <g transform="translate(772.0,160.0) rotate(-4)">
     <g class="stampMark">
       <rect x="0" y="0" width="54" height="16" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
@@ -60,106 +56,93 @@
       <text x="27" y="11.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" font-weight="700" text-anchor="middle" fill="#102948">RELEASE</text>
     </g>
   </g>
-  <rect x="786" y="110" width="44" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
-  <text x="808" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">HTML</text>
+  <rect x="745" y="110" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
+  <text x="788" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
   <line x1="0" y1="202" x2="852" y2="202" stroke="#eef3fa" stroke-width="3"/>
   <rect x="22" y="221" width="20" height="20" fill="none" stroke="#f1b014" stroke-width="1.5"/>
   <text x="32" y="235" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f1b014">02</text>
-  <text x="54" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">xyykmkefke</text>
-  <circle cx="174.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="179.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="184.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="189.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="194.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="199.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="204.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="209.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <text x="54" y="270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">This page: a README and a set of SVG cards, generated offline from a</text>
-  <text x="54" y="290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">public data snapshot.</text>
-  <text x="22" y="338" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#a8b8cf">SHELVES</text>
-  <rect x="22" y="357" width="20" height="20" fill="none" stroke="#f1b014" stroke-width="1.5"/>
-  <text x="32" y="371" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f1b014">03</text>
-  <text x="54" y="376" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">light-novel-library</text>
-  <circle cx="274.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="279.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="284.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="289.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="294.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="299.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="304.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="309.8" cy="370" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <text x="54" y="406" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">A light-novel shelf and reading log built on Bangumi data. It still</text>
-  <text x="54" y="426" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">opens when the source feed is unavailable.</text>
-  <rect x="745" y="354" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
-  <text x="788" y="371" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
-  <line x1="0" y1="446" x2="852" y2="446" stroke="#eef3fa" stroke-width="3"/>
+  <text x="54" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">galgame-library</text>
+  <circle cx="230.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="235.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="240.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="245.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="250.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="255.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="260.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="265.0" cy="234" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <text x="54" y="270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">A Galgame browser and play-log built on Bangumi entries. Finished routes</text>
+  <text x="54" y="290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">are recorded locally, not in a hosted account.</text>
+  <rect x="745" y="218" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
+  <text x="788" y="235" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
+  <line x1="0" y1="310" x2="852" y2="310" stroke="#eef3fa" stroke-width="3"/>
+  <rect x="22" y="329" width="20" height="20" fill="none" stroke="#f1b014" stroke-width="1.5"/>
+  <text x="32" y="343" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f1b014">03</text>
+  <text x="54" y="348" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">light-novel-library</text>
+  <circle cx="274.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="279.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="284.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="289.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="294.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="299.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="304.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="309.8" cy="342" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <text x="54" y="378" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">A light-novel shelf and reading log built on Bangumi data. It still</text>
+  <text x="54" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">opens when the source feed is unavailable.</text>
+  <rect x="745" y="326" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
+  <text x="788" y="343" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
+  <text x="22" y="446" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#a8b8cf">EXPERIMENTS</text>
   <rect x="22" y="465" width="20" height="20" fill="none" stroke="#f1b014" stroke-width="1.5"/>
   <text x="32" y="479" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f1b014">04</text>
-  <text x="54" y="484" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">galgame-library</text>
-  <circle cx="230.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="235.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="240.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="245.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="250.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="255.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="260.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="265.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <text x="54" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">A Galgame browser and play-log built on Bangumi entries. Finished routes</text>
-  <text x="54" y="534" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">are recorded locally, not in a hosted account.</text>
-  <rect x="745" y="462" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
-  <text x="788" y="479" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
+  <text x="54" y="484" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">neon-four2</text>
+  <circle cx="174.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="179.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="184.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="189.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="194.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="199.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="204.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="209.0" cy="478" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <text x="54" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">NEON FOUR2: reach any target number using exactly four 2s. A</text>
+  <text x="54" y="534" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">zero-dependency, single-file puzzle</text>
+  <rect x="786" y="462" width="44" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
+  <text x="808" y="479" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">HTML</text>
   <line x1="0" y1="554" x2="852" y2="554" stroke="#eef3fa" stroke-width="3"/>
   <rect x="22" y="573" width="20" height="20" fill="none" stroke="#f1b014" stroke-width="1.5"/>
   <text x="32" y="587" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f1b014">05</text>
-  <text x="54" y="592" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">bangumi-anime-library</text>
-  <circle cx="297.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="302.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="307.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="312.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="317.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="322.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="327.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="332.2" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <text x="54" y="622" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Local-first Bangumi anime library: browse, search, and maintain a</text>
-  <text x="54" y="642" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">watchlist. The library saves to disk and works offline.</text>
-  <rect x="745" y="570" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
-  <text x="788" y="587" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
-  <line x1="0" y1="662" x2="852" y2="662" stroke="#eef3fa" stroke-width="3"/>
-  <rect x="22" y="681" width="20" height="20" fill="none" stroke="#f1b014" stroke-width="1.5"/>
-  <text x="32" y="695" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" text-anchor="middle" fill="#f1b014">06</text>
-  <text x="54" y="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">.github</text>
-  <circle cx="140.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="145.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="150.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="155.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="160.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="165.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="170.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <circle cx="175.4" cy="694" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
-  <text x="54" y="730" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Account-wide default community health files</text>
+  <text x="54" y="592" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">xyykmkefke</text>
+  <circle cx="174.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="179.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="184.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="189.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="194.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="199.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="204.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <circle cx="209.0" cy="586" r="1.1" fill="#eef3fa" fill-opacity="0.45"/>
+  <text x="54" y="622" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">This page: a README and a set of SVG cards, generated offline from a</text>
+  <text x="54" y="642" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">public data snapshot.</text>
   <style>
-    @keyframes scanMark{0%{transform:translateY(0)}24.17%{transform:translateY(108px)}33.32%{transform:translateY(108px)}40.83%{transform:translateY(244px)}49.99%{transform:translateY(244px)}57.50%{transform:translateY(352px)}66.66%{transform:translateY(352px)}74.17%{transform:translateY(460px)}83.32%{transform:translateY(460px)}90.83%{transform:translateY(568px)}99.99%{transform:translateY(568px)}}
-    .scanMark{animation:scanMark 12s linear infinite}
+    @keyframes scanMark{0%{transform:translateY(0)}29.00%{transform:translateY(108px)}39.99%{transform:translateY(108px)}49.00%{transform:translateY(216px)}59.99%{transform:translateY(216px)}69.00%{transform:translateY(352px)}79.99%{transform:translateY(352px)}89.00%{transform:translateY(460px)}99.99%{transform:translateY(460px)}}
+    .scanMark{animation:scanMark 10s linear infinite}
   </style>
   <rect class="scanMark" x="14" y="118" width="5" height="10" fill="#f1b014"/>
   <style>
     @keyframes projTick{to{transform:translateX(855.1px)}}
     .projTick{animation:projTick 8.0s linear infinite}
   </style>
-  <rect x="22.0" y="792.0" width="135.2" height="8.0" fill="#f1b014"/>
-  <rect x="156.7" y="792.0" width="135.2" height="8.0" fill="#6fa3e6"/>
-  <rect x="291.3" y="792.0" width="135.2" height="8.0" fill="#eef3fa"/>
-  <rect x="426.0" y="792.0" width="135.2" height="8.0" fill="#a8b8cf"/>
-  <rect x="560.7" y="792.0" width="135.2" height="8.0" fill="#28486b"/>
-  <rect x="695.3" y="792.0" width="135.2" height="8.0" fill="#234266"/>
-  <rect class="projTick" x="-25.1" y="792.0" width="47.1" height="8.0" fill="#102948"/>
-  <rect class="projTick" x="782.9" y="792.0" width="47.1" height="8.0" fill="#102948"/>
-  <rect x="22.0" y="792.0" width="808.0" height="8.0" fill="none" stroke="#eef3fa" stroke-width="1"/>
+  <rect x="22.0" y="684.0" width="135.2" height="8.0" fill="#f1b014"/>
+  <rect x="156.7" y="684.0" width="135.2" height="8.0" fill="#6fa3e6"/>
+  <rect x="291.3" y="684.0" width="135.2" height="8.0" fill="#eef3fa"/>
+  <rect x="426.0" y="684.0" width="135.2" height="8.0" fill="#a8b8cf"/>
+  <rect x="560.7" y="684.0" width="135.2" height="8.0" fill="#28486b"/>
+  <rect x="695.3" y="684.0" width="135.2" height="8.0" fill="#234266"/>
+  <rect class="projTick" x="-25.1" y="684.0" width="47.1" height="8.0" fill="#102948"/>
+  <rect class="projTick" x="782.9" y="684.0" width="47.1" height="8.0" fill="#102948"/>
+  <rect x="22.0" y="684.0" width="808.0" height="8.0" fill="none" stroke="#eef3fa" stroke-width="1"/>
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7"/>
       <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0.9 0.9 0 0"/>
     </filter>
   </defs>
-  <rect x="0" y="0" width="856" height="808" filter="url(#grain)" opacity="0.06"/>
+  <rect x="0" y="0" width="856" height="700" filter="url(#grain)" opacity="0.06"/>
 </svg>
