@@ -2,9 +2,79 @@
   <rect x="4" y="4" width="852" height="44" fill="#102948"/>
   <rect x="0" y="0" width="852" height="44" fill="#faf7f0" stroke="#102948" stroke-width="3"/>
   <rect x="0" y="0" width="852" height="44" fill="#f1b014"/>
+  <circle cx="12" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="12" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="36" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="36" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="60" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="60" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="84" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="84" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="108" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="108" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="132" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="132" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="156" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="156" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="180" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="180" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="204" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="204" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="228" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="228" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="252" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="252" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="276" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="276" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="300" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="300" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="324" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="324" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="348" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="348" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="372" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="372" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="396" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="396" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="420" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="420" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="444" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="444" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="468" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="468" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="492" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="492" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="516" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="516" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="540" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="540" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="564" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="564" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="588" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="588" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="612" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="612" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="636" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="636" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="660" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="660" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="684" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="684" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="708" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="708" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="732" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="732" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="756" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="756" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="780" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="780" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="804" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="804" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="828" cy="6" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
+  <circle cx="828" cy="38" r="1.8" fill="#faf7f0" fill-opacity="0.45"/>
   <style>
     @keyframes scroll{to{transform:translateX(-672px)}}
-    .mq{animation:scroll 11.2s linear infinite}
+    .mq{animation:scroll 15.1s steps(34,end) infinite}
   </style>
     <g class="mq">
     <text x="0" y="27.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#102948">now shipping v1.6.28   ·   shelf sync in progress   ·   zero external references</text>

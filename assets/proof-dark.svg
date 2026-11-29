@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="120" viewBox="0 0 856 120" role="img" aria-label="Print specimen strip for xyykmkefke">
+  <rect x="4" y="4" width="852" height="116" fill="#eef3fa"/>
+  <rect x="0" y="0" width="852" height="116" fill="#102948" stroke="#eef3fa" stroke-width="3"/>
+  <style>
+    @keyframes regA{0%,58%{transform:translate(2.6px,1.4px)}58.25%{transform:translate(1.5px,.8px)}58.5%{transform:translate(.6px,.3px)}58.75%,96%{transform:translate(0,0)}96.25%{transform:translate(.9px,.5px)}96.5%{transform:translate(1.8px,1px)}96.75%,100%{transform:translate(2.6px,1.4px)}}
+    @keyframes regB{0%,58%{transform:translate(-2.2px,-1.2px)}58.25%{transform:translate(-1.2px,-.7px)}58.5%{transform:translate(-.5px,-.3px)}58.75%,96%{transform:translate(0,0)}96.25%{transform:translate(-.8px,-.4px)}96.5%{transform:translate(-1.5px,-.8px)}96.75%,100%{transform:translate(-2.2px,-1.2px)}}
+    .reg-a{animation:regA 10s linear infinite}
+    .reg-b{animation:regB 10s linear infinite}
+  </style>
+  <line x1="10.0" y1="10.0" x2="24.0" y2="10.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <line x1="10.0" y1="10.0" x2="10.0" y2="24.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <line x1="842.0" y1="10.0" x2="828.0" y2="10.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <line x1="842.0" y1="10.0" x2="842.0" y2="24.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <line x1="10.0" y1="106.0" x2="24.0" y2="106.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <line x1="10.0" y1="106.0" x2="10.0" y2="92.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <line x1="842.0" y1="106.0" x2="828.0" y2="106.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <line x1="842.0" y1="106.0" x2="842.0" y2="92.0" stroke="#eef3fa" stroke-width="1.5"/>
+  <text x="30" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#a8b8cf">SPECIMEN</text>
+  <g class="reg-b"><text x="30" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="600" fill="#6fa3e6">xyykmkefke</text></g>
+  <g class="reg-a"><text x="30" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="600" fill="#f1b014">xyykmkefke</text></g>
+  <text x="30" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="600" fill="#eef3fa">xyykmkefke</text>
+  <rect x="596" y="26" width="36" height="12" fill="#f1b014" stroke="#eef3fa" stroke-width="1"/>
+  <rect x="632" y="26" width="36" height="12" fill="#6fa3e6" stroke="#eef3fa" stroke-width="1"/>
+  <rect x="668" y="26" width="36" height="12" fill="#eef3fa" stroke="#eef3fa" stroke-width="1"/>
+  <rect x="704" y="26" width="36" height="12" fill="#a8b8cf" stroke="#eef3fa" stroke-width="1"/>
+  <rect x="740" y="26" width="36" height="12" fill="#28486b" stroke="#eef3fa" stroke-width="1"/>
+  <rect x="776" y="26" width="36" height="12" fill="#234266" stroke="#eef3fa" stroke-width="1"/>
+  <circle cx="798" cy="78" r="12" fill="none" stroke="#6fa3e6" stroke-width="2"/>
+  <line x1="782" y1="78" x2="814" y2="78" stroke="#6fa3e6" stroke-width="1.5"/>
+  <line x1="798" y1="62" x2="798" y2="94" stroke="#6fa3e6" stroke-width="1.5"/>
+  <text x="596" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a8b8cf">ED. 2026 · TWO INK</text>
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0.9 0.9 0 0"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="856" height="116" filter="url(#grain)" opacity="0.22"/>
+</svg>

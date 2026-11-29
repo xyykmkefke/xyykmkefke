@@ -82,6 +82,17 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 
 <p><br></p>
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/proof-light.svg">
+  <img alt="print proof strip" src="assets/proof-dark.svg">
+</picture>
+</p>
+
+
+<p><br></p>
+
 <p><sub><strong>AT A GLANCE</strong></sub></p>
 
 <p>
