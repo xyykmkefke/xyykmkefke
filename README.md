@@ -33,19 +33,19 @@
 
 
 <!-- BEGIN HUMAN: edit freely; preserved by build and exempt from drift -->
-> Pipelines by day, shelves by night — I build small, local-first tools for the stories I keep coming back to.
+> Local-first tools for keeping anime, visual novels, and light novels.
 
-:books: The shelves hold anime, visual novels and light novels. Most of these tools exist because a link died or a service shut down once too often[^1] — so everything runs <mark>offline</mark>, saves to disk, and answers to nobody else's server.
+:books: Most of these projects began with a broken link or a note to myself[^1]. The libraries run <mark>offline</mark>, write to disk, and need no server.
 
 > [!TIP]
-> Click the vinyl card above to hear what's on it.
+> Click the record to open the song.
 
 :wrench: **Now:**
-- [x] profile pipeline — shipped, 15 gates green
-- [ ] PDF scanner — teaching it to see printed text
-- [ ] streak graph — filling since 2026-11-28
+- [x] Profile pipeline — shipped; 15 build gates pass
+- [ ] PDF scanner — printed-text extraction
+- [ ] Streak graph — recording since 2026-11-28
 
-[^1]: Not rhetorical. Three shelved projects each started the day their source site went down; the current libraries were written so that the day this site goes quiet, the shelf stays.
+[^1]: Several began after a source site went offline. The data is local, so a site going down does not take the shelf with it.
 <!-- END HUMAN -->
 
 <p><br></p>
@@ -65,16 +65,16 @@
 
 <p><sub><strong>CURRENTLY</strong></sub></p>
 
-- **Building** — the play-log half of galgame-library — routes, saves and stats, all local
-- **Shipping** — the v1.6.2x cycle: watchlist sync edge cases
-- **Learning** — how far CommonMark HTML blocks can be pushed before they push back
+- **Building** — the play-log module in galgame-library: routes, saves, and stats, all local
+- **Shipping** — v1.6.2x: watchlist sync edge cases
+- **Learning** — where CommonMark's HTML-block rules break
 
 <p><br></p>
 
 <p>
 <img align="right" alt="Yamada Ryo giving a thumbs up" src="assets/ryo-thumbs-up.png" width="150">
-Yamada Ryo, from Bocchi the Rock — quiet, dry, always looking a little sideways. She is the character I keep closest, and the one I would want to be caught imitating: unbothered, easily delighted, and incapable of pretending to care about something she does not.
-A shelf is only worth keeping if it is yours. Most of what is here started as a note to myself and turned into a tool I still open, months later.
+Yamada Ryo from Bocchi the Rock — dry, reserved, and usually looking sideways. The character I return to most.
+Everything here began as a note to myself and became a tool I still open.
 </p>
 <br clear="all">
 
@@ -191,12 +191,12 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 <summary>Principles</summary>
 
 <dl>
-<dt>Own your data</dt>
-<dd>Everything saves locally — no account, no sync, no service that can go quiet</dd>
-<dt>Small over clever</dt>
-<dd>One tool per shelf, built until I actually reach for it</dd>
-<dt>Next</dt>
-<dd>A reading log that still works when the links die</dd>
+<dt>Local by default</dt>
+<dd>Files stay on disk. No account, no sync, no hosted service.</dd>
+<dt>Small tools</dt>
+<dd>One tool per job, kept only if I use it.</dd>
+<dt>In progress</dt>
+<dd>A reading log that survives dead links.</dd>
 </dl>
 
 </details>
@@ -210,7 +210,7 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 <dt>Output</dt>
 <dd>One <code>README</code> and a set of <code>SVG</code> cards, rebuilt from a single snapshot</dd>
 <dt>Checks</dt>
-<dd>Gated on contrast, labels and missing assets</dd>
+<dd>Contrast, labels, and missing assets are checked before anything is written</dd>
 <dt>Calendar</dt>
 <dd><code>contributionsCollection</code> via <code>gh api</code>, rendered locally</dd>
 </dl>
@@ -224,9 +224,9 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 <dt>Snapshot</dt>
 <dd>Content lives in one <code>JSON</code> file; the page is rebuilt from it, never hand-edited.</dd>
 <dt>Cards</dt>
-<dd>Every card is an <code>SVG</code> committed to this repository — GitHub sanitises README HTML but leaves repository assets alone.</dd>
+<dd>Every card is an <code>SVG</code> committed to this repository; GitHub serves committed assets as-is.</dd>
 <dt>Themes</dt>
-<dd>Cards follow <code>prefers-color-scheme</code>, so light and dark are both first-class.</dd>
+<dd>Cards follow <code>prefers-color-scheme</code>; both themes are maintained.</dd>
 </dl>
 
 </details>
@@ -234,18 +234,18 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 <details>
 <summary>Under the hood</summary>
 
-This page is a snapshot, not live data — dates are as of build time.
+This page is a snapshot, not live data. Dates are as of build time.
 
 Palette: `#102948` navy · `#f1b014` yellow · `#eef3fa` ink · `#6fa3e6` blue.
 
 ```python
-# this page, three lines
+# the whole page in three calls
 snapshot = load("data/profile.json")
-assert all(gates(snapshot))   # 15 checks — fail means no page
+assert all(gates(snapshot))   # 15 checks; a failure stops the write
 render(snapshot)              # deterministic, offline
 ```
 
-The whole loop, as the platform draws it:
+The build loop:
 
 ```mermaid
 flowchart LR
@@ -255,7 +255,7 @@ flowchart LR
   O --> C[check]
 ```
 
-Why the palette holds: every pairing on this page is checked against the WCAG ratio the gates enforce —
+Every pairing is checked against the WCAG contrast ratio enforced by the gates:
 
 $$\frac{L_1 + 0.05}{L_2 + 0.05} \geq 4.5$$
 
