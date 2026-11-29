@@ -14,14 +14,16 @@
   <circle cx="10.0" cy="154.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="182.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="210.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#faf7f0" stroke="#102948" stroke-width="6">200</text>
-  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#f1b014">200</text>
+  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#faf7f0" stroke="#102948" stroke-width="6">539</text>
+  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#f1b014">539</text>
   <line x1="22" y1="196" x2="770" y2="196" stroke="#d8d2c4" stroke-width="2"/>
   <style>
     @keyframes timeScan{to{transform:translateX(742.0px)}}
     .timeScan{animation:timeScan 20s linear infinite}
-    @keyframes wl50{0%,15.0%{opacity:.12}18.0%,100%{opacity:1}}
-    .wl50{animation:wl50 20s linear infinite}
+    @keyframes wl49{0%,15.0%{opacity:.12}18.0%,100%{opacity:1}}
+    .wl49{animation:wl49 20s linear infinite}
+    @keyframes wl51{0%,40.0%{opacity:.12}43.0%,100%{opacity:1}}
+    .wl51{animation:wl51 20s linear infinite}
     @keyframes wl52{0%,65.0%{opacity:.12}68.0%,100%{opacity:1}}
     .wl52{animation:wl52 20s linear infinite}
     @keyframes beacon{0%,100%{opacity:1}50%{opacity:.35}}
@@ -76,24 +78,27 @@
   <rect x="672" y="192" width="8" height="4" fill="#3f5670"/>
   <rect x="686" y="192" width="8" height="4" fill="#3f5670"/>
   <rect x="700" y="192" width="8" height="4" fill="#3f5670"/>
-  <rect x="714" y="192" width="8" height="4" fill="#3f5670"/>
-  <rect x="728" y="176" width="8" height="20" fill="#f1b014" fill-opacity="0.45" stroke="#102948" stroke-width="2"/>
-  <polygon points="736,176 742,172 742,192 736,196" fill="#f1b014" fill-opacity="0.25" stroke="#102948" stroke-width="2"/>
-  <polygon points="728,176 734,172 742,172 736,176" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
-  <rect class="wl50" x="730.9" y="185.2" width="2.2" height="2.0" fill="#102948"/>
-  <rect x="742" y="192" width="8" height="4" fill="#3f5670"/>
-  <rect x="756" y="78" width="8" height="118" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
-  <polygon points="764,78 770,74 770,192 764,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
-  <polygon points="756,78 762,74 770,74 764,78" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
-  <rect class="wl52" x="758.9" y="92.8" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl52" x="758.9" y="114.4" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl52" x="758.9" y="136.0" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl52" x="758.9" y="157.6" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl52" x="758.9" y="179.2" width="2.2" height="2.0" fill="#102948"/>
-  <line x1="760.0" y1="69" x2="760.0" y2="78" stroke="#102948" stroke-width="1.5"/>
-  <rect class="beacon" x="758.4" y="66" width="3.2" height="3.2" fill="#2b538e"/>
+  <rect x="714" y="178" width="8" height="18" fill="#f1b014" fill-opacity="0.45" stroke="#102948" stroke-width="2"/>
+  <polygon points="722,178 728,174 728,192 722,196" fill="#f1b014" fill-opacity="0.25" stroke="#102948" stroke-width="2"/>
+  <polygon points="714,178 720,174 728,174 722,178" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
+  <rect class="wl49" x="716.9" y="185.9" width="2.2" height="2.0" fill="#102948"/>
+  <rect x="728" y="192" width="8" height="4" fill="#3f5670"/>
+  <rect x="742" y="78" width="8" height="118" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
+  <polygon points="750,78 756,74 756,192 750,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
+  <polygon points="742,78 748,74 756,74 750,78" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
+  <rect class="wl51" x="744.9" y="92.8" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="114.4" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="136.0" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="157.6" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="179.2" width="2.2" height="2.0" fill="#102948"/>
+  <rect x="756" y="84" width="8" height="112" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
+  <polygon points="764,84 770,80 770,192 764,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
+  <polygon points="756,84 762,80 770,80 764,84" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
+  <rect class="wl52" x="758.9" y="139.2" width="2.2" height="2.0" fill="#102948"/>
+  <line x1="760.0" y1="75" x2="760.0" y2="84" stroke="#102948" stroke-width="1.5"/>
+  <rect class="beacon" x="758.4" y="72" width="3.2" height="3.2" fill="#2b538e"/>
   <rect class="timeScan" x="28" y="52" width="2" height="144" fill="#f1b014" fill-opacity="0.7"/>
-  <text x="24" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#d8d2c4">53 weeks · 200 contributions</text>
+  <text x="24" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#d8d2c4">53 weeks · 539 contributions</text>
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7"/>
