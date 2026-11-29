@@ -87,3 +87,10 @@
 - 新增分区索引条（`index_glance` / `index_shipping`）替换两个纯文字 kicker：44px 高，含页码轮转（01→02→03，15s）、裁切线、版次行、色标刻度、模切拇指标签、条码、folio 与四象限套准灯；仓库卡底部加 8px 色标带（8s 循环）。测试 226，门禁全绿。
 - languages / skyline / repositories 左侧加静态装订轨（x=10、孔距 28px）；卡片间保持分页断口，索引条不加。
 - 仓库卡目录化：黄描边方框行号 01–06、加粗点线、首行双线 `RELEASE` 印章（12s 轻压）、目录栏走标（每行 2s）；`TEAR HERE` 撕线改为 6 段渐进显现（9s 一轮）；语言条加 20s 墨量扫描线；贡献城加 20s 时间游标与顺序亮灯。测试 228。
+
+## 2026-11-29 维护：版本号校正 + 死资产清理
+
+- 主页转入封版维护：不再新增动效、卡片或装饰。
+- 走马灯文案由 `now shipping v1.6.28` 校正为 `v1.6.31`，与 releases 最新条目一致。
+- 删除无引用的 `assets/genart-dark.png`、`genart-light.png`、`typing-dark.svg`、`typing-light.svg`。
+- 核验：`build`/`check` 15 门禁全绿，测试 228 通过。
