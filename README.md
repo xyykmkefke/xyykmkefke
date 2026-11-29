@@ -269,8 +269,4 @@ $$\frac{L_1 + 0.05}{L_2 + 0.05} \geq 4.5$$
 <img alt="Yamada Ryo glancing sideways at someone off-screen" src="assets/ryo-glance.gif" width="428">
 </p>
 
-<p align="center">
-<img alt="Pixel-art portrait of Ryo" src="assets/portrait-pixel-dark.png" width="176">
-</p>
-
 <p><br></p>
