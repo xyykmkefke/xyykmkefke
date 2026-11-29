@@ -79,7 +79,7 @@
 
 ## 2026-11-29 同步：印刷样张条 + 走纸
 
-- 新增 `assets/proof-dark.svg` / `-light.svg`（3705 B）：116px 印刷样张分隔条，黄/蓝两版错位后 3 步套准，10s 循环；含裁切线、色标条、套准靶。
-- `assets/marquee-dark.svg` / `-light.svg`：平滑滚动改为 `steps()` 走纸步进 + 两排齿孔。
+- 新增 `assets/proof-dark.svg` / `-light.svg`（3705 B）：116px 印刷样张分隔条，黄/蓝两版错位后平滑套准，10s 循环；含裁切线、色标条、套准靶。
+- `assets/marquee-dark.svg` / `-light.svg`：连续滚动 + 两排固定齿孔，保持流畅（不使用 `steps()` 帧式步进）。
 - README 在个人叙事与 AT A GLANCE 之间插入样张条。
 - 核验：README + 4 个变更资产远端 blob sha 全部 MATCH；jsDelivr 线上文件与本地哈希一致，复跑相位探针 proof 2253 px / marquee 4672 px；`build`/`check` 15 门禁全绿，测试 225 通过。

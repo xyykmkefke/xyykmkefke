@@ -2,10 +2,10 @@
   <rect x="4" y="4" width="852" height="116" fill="#eef3fa"/>
   <rect x="0" y="0" width="852" height="116" fill="#102948" stroke="#eef3fa" stroke-width="3"/>
   <style>
-    @keyframes regA{0%,58%{transform:translate(2.6px,1.4px)}58.25%{transform:translate(1.5px,.8px)}58.5%{transform:translate(.6px,.3px)}58.75%,96%{transform:translate(0,0)}96.25%{transform:translate(.9px,.5px)}96.5%{transform:translate(1.8px,1px)}96.75%,100%{transform:translate(2.6px,1.4px)}}
-    @keyframes regB{0%,58%{transform:translate(-2.2px,-1.2px)}58.25%{transform:translate(-1.2px,-.7px)}58.5%{transform:translate(-.5px,-.3px)}58.75%,96%{transform:translate(0,0)}96.25%{transform:translate(-.8px,-.4px)}96.5%{transform:translate(-1.5px,-.8px)}96.75%,100%{transform:translate(-2.2px,-1.2px)}}
-    .reg-a{animation:regA 10s linear infinite}
-    .reg-b{animation:regB 10s linear infinite}
+    @keyframes regA{0%,58%{transform:translate(2.6px,1.4px)}64%,96%{transform:translate(0,0)}100%{transform:translate(2.6px,1.4px)}}
+    @keyframes regB{0%,58%{transform:translate(-2.2px,-1.2px)}64%,96%{transform:translate(0,0)}100%{transform:translate(-2.2px,-1.2px)}}
+    .reg-a{animation:regA 10s cubic-bezier(.4,0,.2,1) infinite}
+    .reg-b{animation:regB 10s cubic-bezier(.4,0,.2,1) infinite}
   </style>
   <line x1="10.0" y1="10.0" x2="24.0" y2="10.0" stroke="#eef3fa" stroke-width="1.5"/>
   <line x1="10.0" y1="10.0" x2="10.0" y2="24.0" stroke="#eef3fa" stroke-width="1.5"/>
