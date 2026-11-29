@@ -157,6 +157,15 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 </p>
 
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tear-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tear-light.svg">
+  <img alt="tear-off rule" src="assets/tear-dark.svg">
+</picture>
+</p>
+
+
 <p><br></p>
 
 <p>

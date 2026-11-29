@@ -86,3 +86,4 @@
 - 曾加过 `RUN THE PRESS` 折叠块，同日按用户要求移除；README 与 `details` 布局均已回退。
 - 新增分区索引条（`index_glance` / `index_shipping`）替换两个纯文字 kicker：44px 高，含页码轮转（01→02→03，15s）、裁切线、版次行、色标刻度、模切拇指标签、条码、folio 与四象限套准灯；仓库卡底部加 8px 色标带（8s 循环）。测试 226，门禁全绿。
 - languages / skyline / repositories 左侧加静态装订轨（x=10、孔距 28px）；卡片间保持分页断口，索引条不加。
+- 仓库卡目录化：行号 01–06、点线引导、首行 `RELEASE` 印章（12s 轻压）；新增无边框 `TEAR HERE` 撕线卡（走马灯与 SHIPPING 之间）。测试 227。

@@ -35,37 +35,89 @@
   <circle cx="10.0" cy="742.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="770.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="798.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <style>
+    @keyframes stampPress{0%,4%{transform:scale(1.12);opacity:.65}8%,100%{transform:scale(1);opacity:1}}
+    .stampMark{animation:stampPress 12s linear infinite;transform-box:fill-box;transform-origin:center}
+  </style>
   <text x="22" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#a8b8cf">EXPERIMENTS</text>
-  <text x="22" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">neon-four2</text>
-  <text x="22" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">NEON FOUR2 — reach any target number using exactly four 2s. A</text>
-  <text x="22" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">zero-dependency, single-file puzzle</text>
+  <text x="22" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a8b8cf">01</text>
+  <text x="54" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">neon-four2</text>
+  <circle cx="174.0" cy="126" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="179.0" cy="126" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="184.0" cy="126" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="189.0" cy="126" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="194.0" cy="126" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="199.0" cy="126" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <text x="54" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">NEON FOUR2 — reach any target number using exactly four 2s. A</text>
+  <text x="54" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">zero-dependency, single-file puzzle</text>
+  <g transform="translate(772.0,160.0) rotate(-4)">
+    <g class="stampMark">
+      <rect x="0" y="0" width="54" height="16" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
+      <text x="27" y="11" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="8" font-weight="700" text-anchor="middle" fill="#102948">RELEASE</text>
+    </g>
+  </g>
   <rect x="786" y="110" width="44" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
   <text x="808" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">HTML</text>
   <line x1="0" y1="202" x2="852" y2="202" stroke="#eef3fa" stroke-width="3"/>
-  <text x="22" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">xyykmkefke</text>
-  <text x="22" y="270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">This page: a README and a set of SVG cards, generated offline from a public</text>
-  <text x="22" y="290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">data snapshot</text>
+  <text x="22" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a8b8cf">02</text>
+  <text x="54" y="240" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">xyykmkefke</text>
+  <circle cx="174.0" cy="234" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="179.0" cy="234" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="184.0" cy="234" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="189.0" cy="234" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="194.0" cy="234" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="199.0" cy="234" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <text x="54" y="270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">This page: a README and a set of SVG cards, generated offline from a</text>
+  <text x="54" y="290" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">public data snapshot</text>
   <text x="22" y="338" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#a8b8cf">SHELVES</text>
-  <text x="22" y="376" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">light-novel-library</text>
-  <text x="22" y="406" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Light-novel shelf and reading log on Bangumi data. Built to outlive link</text>
-  <text x="22" y="426" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">rot: the library still opens after the feed dies.</text>
+  <text x="22" y="376" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a8b8cf">03</text>
+  <text x="54" y="376" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">light-novel-library</text>
+  <circle cx="274.8" cy="370" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="279.8" cy="370" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="284.8" cy="370" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="289.8" cy="370" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="294.8" cy="370" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="299.8" cy="370" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <text x="54" y="406" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Light-novel shelf and reading log on Bangumi data. Built to outlive link</text>
+  <text x="54" y="426" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">rot: the library still opens after the feed dies.</text>
   <rect x="745" y="354" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
   <text x="788" y="371" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
   <line x1="0" y1="446" x2="852" y2="446" stroke="#eef3fa" stroke-width="3"/>
-  <text x="22" y="484" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">galgame-library</text>
-  <text x="22" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">A Galgame browser and play-log on Bangumi entries. Every finished route</text>
-  <text x="22" y="534" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">gets a line in the log — stored locally, never in somebody's cloud.</text>
+  <text x="22" y="484" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a8b8cf">04</text>
+  <text x="54" y="484" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">galgame-library</text>
+  <circle cx="230.0" cy="478" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="235.0" cy="478" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="240.0" cy="478" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="245.0" cy="478" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="250.0" cy="478" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="255.0" cy="478" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <text x="54" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">A Galgame browser and play-log on Bangumi entries. Every finished route</text>
+  <text x="54" y="534" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">gets a line in the log — stored locally, never in somebody's cloud.</text>
   <rect x="745" y="462" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
   <text x="788" y="479" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
   <line x1="0" y1="554" x2="852" y2="554" stroke="#eef3fa" stroke-width="3"/>
-  <text x="22" y="592" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">bangumi-anime-library</text>
-  <text x="22" y="622" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Local-first Bangumi anime library: browse, search and keep a watchlist. The</text>
-  <text x="22" y="642" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">shelf saves to disk and reads fine without a network.</text>
+  <text x="22" y="592" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a8b8cf">05</text>
+  <text x="54" y="592" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">bangumi-anime-library</text>
+  <circle cx="297.2" cy="586" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="302.2" cy="586" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="307.2" cy="586" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="312.2" cy="586" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="317.2" cy="586" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="322.2" cy="586" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <text x="54" y="622" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Local-first Bangumi anime library: browse, search and keep a watchlist.</text>
+  <text x="54" y="642" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">The shelf saves to disk and reads fine without a network.</text>
   <rect x="745" y="570" width="85" height="24" fill="#f1b014" stroke="#eef3fa" stroke-width="2"/>
   <text x="788" y="587" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" text-anchor="middle" fill="#102948">JavaScript</text>
   <line x1="0" y1="662" x2="852" y2="662" stroke="#eef3fa" stroke-width="3"/>
-  <text x="22" y="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">.github</text>
-  <text x="22" y="730" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Account-wide default community health files</text>
+  <text x="22" y="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a8b8cf">06</text>
+  <text x="54" y="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#eef3fa">.github</text>
+  <circle cx="140.4" cy="694" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="145.4" cy="694" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="150.4" cy="694" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="155.4" cy="694" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="160.4" cy="694" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <circle cx="165.4" cy="694" r="0.9" fill="#a8b8cf" fill-opacity="0.55"/>
+  <text x="54" y="730" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Account-wide default community health files</text>
   <style>
     @keyframes projTick{to{transform:translateX(855.1px)}}
     .projTick{animation:projTick 8.0s linear infinite}
