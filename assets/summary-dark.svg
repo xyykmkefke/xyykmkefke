@@ -6,6 +6,19 @@
   <line x1="0" y1="38" x2="852" y2="38" stroke="#eef3fa" stroke-width="3"/>
   <text x="22" y="24" font-family="Georgia,'Times New Roman',serif" font-size="12" font-weight="700" fill="#102948">LANGUAGES</text>
   <path d="M 820 9 L 821 16 L 827 12 L 823 18 L 830 19 L 823 20 L 827 26 L 821 22 L 820 29 L 819 22 L 813 26 L 817 20 L 810 19 L 817 18 L 813 12 L 819 16 Z" fill="#102948"/>
+  <line x1="10.0" y1="0" x2="10.0" y2="336" stroke="#28486b" stroke-width="2"/>
+  <circle cx="10.0" cy="14.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="42.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="70.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="98.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="126.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="154.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="182.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="210.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="238.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="266.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="294.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
+  <circle cx="10.0" cy="322.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <text x="22" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">JavaScript</text>
   <text x="830" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">47%</text>
   <rect x="22" y="88" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>

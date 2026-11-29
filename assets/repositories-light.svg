@@ -5,6 +5,36 @@
   <line x1="0" y1="38" x2="852" y2="38" stroke="#102948" stroke-width="3"/>
   <text x="22" y="24" font-family="Georgia,'Times New Roman',serif" font-size="12" font-weight="700" fill="#102948">SELECTED PROJECTS</text>
   <path d="M 820 9 L 821 16 L 827 12 L 823 18 L 830 19 L 823 20 L 827 26 L 821 22 L 820 29 L 819 22 L 813 26 L 817 20 L 810 19 L 817 18 L 813 12 L 819 16 Z" fill="#102948"/>
+  <line x1="10.0" y1="0" x2="10.0" y2="808" stroke="#d8d2c4" stroke-width="2"/>
+  <circle cx="10.0" cy="14.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="42.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="70.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="98.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="126.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="154.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="182.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="210.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="238.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="266.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="294.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="322.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="350.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="378.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="406.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="434.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="462.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="490.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="518.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="546.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="574.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="602.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="630.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="658.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="686.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="714.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="742.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="770.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
+  <circle cx="10.0" cy="798.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <text x="22" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#526072">EXPERIMENTS</text>
   <text x="22" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#102948">neon-four2</text>
   <text x="22" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">NEON FOUR2 — reach any target number using exactly four 2s. A</text>
