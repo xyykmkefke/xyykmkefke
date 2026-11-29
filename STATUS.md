@@ -12,12 +12,12 @@
 
 ## 内容怎么来的
 
-1. 在私有工具仓库跑 `python run.py sync` 拉取公开账户数据到 JSON 快照；
-2. `python run.py build` 渲染 `out/README.md` 与三张 SVG，并通过全部门禁；
-3. `python run.py check` 确认产物逐字节一致；
-4. 把 `out/` 的产物复制到本仓库，提交并推送。
+1. 私有工具仓库 `profile-readme-pipeline` 定期执行 `python -m readmepipe sync`，把公开账户数据写入 JSON 快照；
+2. `python -m readmepipe build` 渲染 `out/README.md` 与全部 SVG，并通过 15 项门禁；
+3. `python -m readmepipe check` 确认产物逐字节一致；
+4. 只把内容有变化的文件通过 Contents API 发到本仓库，不整仓复制。
 
-不依赖 GitHub Action、不依赖第三方图片服务、不依赖 API token。
+更新由本机 Windows 计划任务触发（每周一次 + 登录补跑 + 换季当天），不使用 GitHub Actions；页面本身不依赖任何外部图片服务或第三方运行时。
 
 ## 人工编辑约定
 
@@ -152,3 +152,10 @@
 - 走马灯文案由 `now shipping v1.6.28` 校正为 `v1.6.31`，与 releases 最新条目一致。
 - 删除无引用的 `assets/genart-dark.png`、`genart-light.png`、`typing-dark.svg`、`typing-light.svg`。
 - 核验：`build`/`check` 15 门禁全绿，测试 228 通过。
+
+## 2026-11-29 自动维护与派生版次
+
+- 更新改为本机计划任务驱动：每周日 21:00、登录后 10 分钟补跑、3/6/9/12 月 1 日换季准点；失败不影响线上。
+- 走马灯版本号与版次日期改为从快照派生（`{release}` / `{year}` / `{month}` / `{volume}`），修正了 `v1.6.31` 落后于 `v1.6.64` 的陈旧文案。
+- 索引条四枚乐器图标改用在线上线条套件（IconOven, MIT）；页底像素小人已移除，对应的 pixel / genart 生成器一并删除。
+- 核验：测试 240 通过，`build` / `check` 15 门禁全绿。
