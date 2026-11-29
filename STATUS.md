@@ -83,4 +83,4 @@
 - `assets/marquee-dark.svg` / `-light.svg`：连续滚动，保持流畅（不使用 `steps()` 帧式步进）；首版加的 68 个齿孔圆点已因卡顿移除，文件回到 1355 B。
 - README 在个人叙事与 AT A GLANCE 之间插入样张条。
 - 核验：README + 4 个变更资产远端 blob sha 全部 MATCH；jsDelivr 线上文件与本地哈希一致，复跑相位探针 proof 2253 px / marquee 4672 px；`build`/`check` 15 门禁全绿，测试 225 通过。
-- 新增互动折叠块 `RUN THE PRESS`（样张条下方），内含同一张 `proof-dark/light.svg`；点击展开后可见，线上已验证可展开并存在帧间差异（是否严格从第 0 帧开始仍待专项探针）。提交 `c364a0a`。
+- 曾加过 `RUN THE PRESS` 折叠块，同日按用户要求移除；README 与 `details` 布局均已回退。

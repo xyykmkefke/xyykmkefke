@@ -91,20 +91,6 @@ A shelf is only worth keeping if it is yours. Most of what is here started as a 
 </p>
 
 
-<details>
-<summary>RUN THE PRESS</summary>
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/proof-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/proof-light.svg">
-  <img alt="Print proof strip replaying its registration cycle" src="assets/proof-dark.svg" width="856">
-</picture>
-</p>
-
-
-</details>
-
 <p><br></p>
 
 <p><sub><strong>AT A GLANCE</strong></sub></p>
