@@ -26,14 +26,14 @@
   <circle cx="10.0" cy="462.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="490.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <text x="22" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">JavaScript</text>
-  <text x="830" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">48%</text>
+  <text x="830" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">49%</text>
   <rect x="22" y="88" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
-  <rect x="25" y="91" width="384" height="10" fill="#f1b014"/>
+  <rect x="25" y="91" width="393" height="10" fill="#f1b014"/>
   <rect class="ink0" x="22" y="86" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <text x="22" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">HTML</text>
-  <text x="830" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">27%</text>
+  <text x="830" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">26%</text>
   <rect x="22" y="150" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
-  <rect x="25" y="153" width="215" height="10" fill="#f1b014"/>
+  <rect x="25" y="153" width="210" height="10" fill="#f1b014"/>
   <rect class="ink1" x="22" y="148" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <text x="22" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Python</text>
   <text x="830" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">17%</text>
@@ -41,14 +41,14 @@
   <rect x="25" y="215" width="135" height="10" fill="#f1b014"/>
   <rect class="ink2" x="22" y="210" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <text x="22" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">TypeScript</text>
-  <text x="830" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">4.7%</text>
+  <text x="830" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">4.6%</text>
   <rect x="22" y="274" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
   <rect x="25" y="277" width="37" height="10" fill="#f1b014"/>
   <rect class="ink3" x="22" y="272" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <text x="22" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">Svelte</text>
-  <text x="830" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">2.4%</text>
+  <text x="830" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">2.0%</text>
   <rect x="22" y="336" width="808" height="16" fill="#234266" stroke="#eef3fa" stroke-width="2"/>
-  <rect x="25" y="339" width="19" height="10" fill="#f1b014"/>
+  <rect x="25" y="339" width="16" height="10" fill="#f1b014"/>
   <rect class="ink4" x="22" y="334" width="1.2" height="20" fill="#eef3fa" fill-opacity="0.75"/>
   <text x="22" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#a8b8cf">CSS</text>
   <text x="830" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#6fa3e6">1.4%</text>
