@@ -179,7 +179,7 @@ Everything here began as a note to myself and became a tool I still open.
 
 **Repositories:** <kbd>[bangumi-anime-library](https://github.com/xyykmkefke/bangumi-anime-library)</kbd> <kbd>[galgame-library](https://github.com/xyykmkefke/galgame-library)</kbd> <kbd>[light-novel-library](https://github.com/xyykmkefke/light-novel-library)</kbd> <kbd>[neon-four2](https://github.com/xyykmkefke/neon-four2)</kbd>
 
-- **v1.6.65** — shipped · bangumi-anime-library · 2026-11-29
+- **v1.6.70** — shipped · bangumi-anime-library · 2026-11-30
 - **v1.6.0** — shipped · cs2-schedule · 2026-11-29
 - **v0.1.0** — shipped · neon-four2 · 2026-11-28
 - **v0.1.0** — shipped · light-novel-library · 2026-11-28
