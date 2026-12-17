@@ -14,8 +14,8 @@
   <circle cx="10.0" cy="154.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="182.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
   <circle cx="10.0" cy="210.0" r="2.5" fill="#102948" stroke="#a8b8cf" stroke-width="1"/>
-  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#102948" stroke="#eef3fa" stroke-width="6">2007</text>
-  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#f1b014">2007</text>
+  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#102948" stroke="#eef3fa" stroke-width="6">2008</text>
+  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#f1b014">2008</text>
   <line x1="22" y1="196" x2="770" y2="196" stroke="#28486b" stroke-width="2"/>
   <style>
     @keyframes timeScan{to{transform:translateX(742.0px)}}
@@ -115,15 +115,15 @@
   <rect x="756" y="145" width="8" height="51" fill="#f1b014" fill-opacity="1.00" stroke="#eef3fa" stroke-width="2"/>
   <polygon points="764,145 770,141 770,192 764,196" fill="#f1b014" fill-opacity="0.55" stroke="#eef3fa" stroke-width="2"/>
   <polygon points="756,145 762,141 770,141 764,145" fill="#102948" stroke="#eef3fa" stroke-width="2"/>
-  <rect class="wl52" x="758.9" y="153.5" width="2.2" height="2.0" fill="#eef3fa"/>
-  <rect class="wl52" x="758.9" y="161.6" width="2.2" height="2.0" fill="#eef3fa"/>
-  <rect class="wl52" x="758.9" y="169.7" width="2.2" height="2.0" fill="#eef3fa"/>
+  <rect class="wl52" x="758.9" y="153.4" width="2.2" height="2.0" fill="#eef3fa"/>
+  <rect class="wl52" x="758.9" y="161.5" width="2.2" height="2.0" fill="#eef3fa"/>
+  <rect class="wl52" x="758.9" y="169.6" width="2.2" height="2.0" fill="#eef3fa"/>
   <rect class="wl52" x="758.9" y="177.8" width="2.2" height="2.0" fill="#eef3fa"/>
   <rect class="wl52" x="758.9" y="185.9" width="2.2" height="2.0" fill="#eef3fa"/>
   <line x1="760.0" y1="136" x2="760.0" y2="145" stroke="#eef3fa" stroke-width="1.5"/>
   <rect class="beacon" x="758.4" y="133" width="3.2" height="3.2" fill="#6fa3e6"/>
   <rect class="timeScan" x="28" y="52" width="2" height="144" fill="#f1b014" fill-opacity="0.7"/>
-  <text x="24" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#28486b">53 weeks · 2007 contributions</text>
+  <text x="24" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#28486b">53 weeks · 2008 contributions</text>
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7"/>
