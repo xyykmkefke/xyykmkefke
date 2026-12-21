@@ -1,6 +1,6 @@
-- 状态：进行中
+- 状态：已冻结（上游 profile-readme-pipeline 于 2026-12-21 封存，自动更新停止）
 - 创建日期：2026-11-26
-- 最后更新：2026-11-29
+- 最后更新：2026-12-21
 - 一句话说明：GitHub 主页 README 的线上产物仓库，只放最终展示内容。
 - 归档原因：无
 
@@ -17,7 +17,7 @@
 3. `python -m readmepipe check` 确认产物逐字节一致；
 4. 只把内容有变化的文件通过 Contents API 发到本仓库，不整仓复制。
 
-更新由本机 Windows 计划任务触发（每周一次 + 登录补跑 + 换季当天），不使用 GitHub Actions；页面本身不依赖任何外部图片服务或第三方运行时。
+更新由上游私有仓 `profile-readme-pipeline` 的 GitHub Actions 定时工作流（`.github/workflows/refresh-profile.yml`，每周日 13:00 UTC）触发（2026-12-17 由本机计划任务迁至云端）；**2026-12-21 上游仓归档后定时刷新已停，本仓冻结于该日快照**。页面本身不依赖任何外部图片服务或第三方运行时。
 
 ## 人工编辑约定
 
@@ -159,3 +159,9 @@
 - 走马灯版本号与版次日期改为从快照派生（`{release}` / `{year}` / `{month}` / `{volume}`），修正了 `v1.6.31` 落后于 `v1.6.64` 的陈旧文案。
 - 索引条四枚乐器图标改用在线上线条套件（IconOven, MIT）；页底像素小人已移除，对应的 pixel / genart 生成器一并删除。
 - 核验：测试 240 通过，`build` / `check` 15 门禁全绿。
+
+## 2026-12-21 冻结点（上游封存）
+
+- 产物由 `profile-readme-pipeline` 用 2026-12-21T15:45:25Z 快照重新生成并同步：公开仓库 9 → 21、贡献总数 565 → 1932；SHIPPING 行更新为最新 release（gameshot-vault v0.1.0、table-diff v0.1.0、cs2-schedule v1.7.0 等）；skyline / summary 等卡片按新数据重绘。
+- 上游 `profile-readme-pipeline` 同日归档（只读），其云端定时刷新随归档停止：本仓不再自动更新；解档上游并手动触发 workflow（或本地 `gh auth login` 后按 README 跑 sync/build/check）可继续。
+- 人工区（`BEGIN HUMAN` / `END HUMAN` 之间）逐字节未变。
