@@ -50,8 +50,6 @@
 
 <p><br></p>
 
-<kbd>[GitHub](https://github.com/xyykmkefke)</kbd>
-
 <hr>
 
 <blockquote>
