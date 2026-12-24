@@ -33,7 +33,7 @@
 
 
 <!-- BEGIN HUMAN: edit freely; preserved by build and exempt from drift -->
-> Local-first tools for keeping anime, visual novels, and light novels.
+> Local-first tools for anime, visual novels, light novels, game screenshots, and table diffs — offline, gate-checked, disk-saved.
 
 :books: Most of these projects began with a broken link or a note to myself[^1]. The libraries run <mark>offline</mark>, write to disk, and need no server.
 
@@ -50,8 +50,6 @@
 
 <p><br></p>
 
-<kbd>[GitHub](https://github.com/xyykmkefke)</kbd>
-
 <hr>
 
 <blockquote>
@@ -66,7 +64,7 @@
 <p><sub><strong>CURRENTLY</strong></sub></p>
 
 - **Building** — the play-log module in galgame-library: routes, saves, and stats, all local
-- **Shipping** — v1.6.2x: watchlist sync edge cases
+- **Shipping** — v0.1.0: gameshot-vault + table-diff shipped; offline OCR & visual table diff
 - **Learning** — where CommonMark's HTML-block rules break
 
 <p><br></p>
@@ -231,7 +229,7 @@ Everything here began as a note to myself and became a tool I still open.
 
 </details>
 
-<details>
+<details open>
 <summary>Under the hood</summary>
 
 This page is a snapshot, not live data. Dates are as of build time.
