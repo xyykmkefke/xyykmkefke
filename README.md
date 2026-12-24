@@ -41,9 +41,9 @@
 > Click the record to open the song.
 
 :wrench: **Now:**
-- [x] Profile pipeline — shipped; 15 build gates pass
-- [ ] PDF scanner — printed-text extraction
-- [ ] Streak graph — recording since 2026-11-28
+- [x] Profile pipeline — shipped; 15 build gates pass, archived 2026-12-21
+- [x] Five local-first PWA — code-frozen, scheduled data refresh alive
+- [ ] Printed-text PDF scanner — parked; not in active development
 
 [^1]: Several began after a source site went offline. The data is local, so a site going down does not take the shelf with it.
 <!-- END HUMAN -->
