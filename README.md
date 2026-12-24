@@ -41,14 +41,14 @@
 > Click the record to open the song.
 
 :wrench: **Now:**
-- [x] Profile pipeline — shipped; 15 build gates pass, archived 2026-12-21
-- [x] Five local-first PWA — code-frozen, scheduled data refresh alive
+- [x] Profile pipeline — shipped; build report `ok` with 0 failed checks; rebuilt on manual dispatch (scheduled run disabled 2026-12-24)
+- [x] Five local-first PWA — code-frozen 2026-12-24; data refresh: cs2 hourly · bangumi weekly · galgame & light-novel monthly · cyber-egg none (local-only)
 - [ ] Printed-text PDF scanner — parked; not in active development
-
-[^1]: Several began after a source site went offline. The data is local, so a site going down does not take the shelf with it.
 <!-- END HUMAN -->
 
 <p><br></p>
+
+<kbd>[Blog](https://xyykmkefke.github.io/)</kbd>
 
 <hr>
 
@@ -177,11 +177,11 @@ Everything here began as a note to myself and became a tool I still open.
 
 **Repositories:** <kbd>[bangumi-anime-library](https://github.com/xyykmkefke/bangumi-anime-library)</kbd> <kbd>[galgame-library](https://github.com/xyykmkefke/galgame-library)</kbd> <kbd>[light-novel-library](https://github.com/xyykmkefke/light-novel-library)</kbd> <kbd>[neon-four2](https://github.com/xyykmkefke/neon-four2)</kbd> <kbd>[table-diff](https://github.com/xyykmkefke/table-diff)</kbd> <kbd>[gameshot-vault](https://github.com/xyykmkefke/gameshot-vault)</kbd>
 
+- **v0.6.0** — shipped · evolve-compiler · 2026-12-24
 - **v0.1.0** — shipped · gameshot-vault · 2026-12-20
 - **v0.1.0** — shipped · table-diff · 2026-12-20
 - **build-seed** — shipped · galgame-library · 2026-12-17
 - **build-seed** — shipped · light-novel-library · 2026-12-17
-- **v1.7.0** — shipped · cs2-schedule · 2026-12-13
 
 <p><br></p>
 
