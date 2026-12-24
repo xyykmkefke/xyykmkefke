@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="856" height="1208" viewBox="0 0 856 1208" role="img" aria-label="languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="712" viewBox="0 0 856 712" role="img" aria-label="languages">
 <g transform="translate(0,0)">
-  <rect x="4" y="4" width="852" height="1204" fill="#102948"/>
-  <rect x="0" y="0" width="852" height="1204" fill="#faf7f0" stroke="#102948" stroke-width="3"/>
+  <rect x="4" y="4" width="852" height="708" fill="#102948"/>
+  <rect x="0" y="0" width="852" height="708" fill="#faf7f0" stroke="#102948" stroke-width="3"/>
   <rect x="0" y="0" width="852" height="38" fill="#f1b014"/>
   <line x1="0" y1="38" x2="852" y2="38" stroke="#102948" stroke-width="3"/>
   <text x="22" y="24" font-family="Georgia,'Times New Roman',serif" font-size="12" font-weight="700" fill="#102948">LANGUAGES</text>
   <path d="M 820 9 L 821 16 L 827 12 L 823 18 L 830 19 L 823 20 L 827 26 L 821 22 L 820 29 L 819 22 L 813 26 L 817 20 L 810 19 L 817 18 L 813 12 L 819 16 Z" fill="#102948"/>
-  <line x1="10.0" y1="0" x2="10.0" y2="1204" stroke="#d8d2c4" stroke-width="2"/>
+  <line x1="10.0" y1="0" x2="10.0" y2="708" stroke="#d8d2c4" stroke-width="2"/>
   <circle cx="10.0" cy="14.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="42.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="70.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
@@ -32,114 +32,56 @@
   <circle cx="10.0" cy="630.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="658.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="686.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="714.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="742.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="770.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="798.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="826.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="854.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="882.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="910.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="938.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="966.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="994.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="1022.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="1050.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="1078.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="1106.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="1134.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="1162.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <circle cx="10.0" cy="1190.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <text x="22" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">JavaScript</text>
-  <text x="830" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">39%</text>
+  <text x="830" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">55%</text>
   <rect x="22" y="88" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="91" width="316" height="10" fill="#f1b014"/>
+  <rect x="25" y="91" width="440" height="10" fill="#f1b014"/>
   <rect class="ink0" x="22" y="86" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
   <text x="22" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">HTML</text>
-  <text x="830" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">32%</text>
+  <text x="830" y="142" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">15%</text>
   <rect x="22" y="150" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="153" width="258" height="10" fill="#f1b014"/>
+  <rect x="25" y="153" width="118" height="10" fill="#f1b014"/>
   <rect class="ink1" x="22" y="148" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
   <text x="22" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Python</text>
-  <text x="830" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">17%</text>
+  <text x="830" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">13%</text>
   <rect x="22" y="212" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="215" width="136" height="10" fill="#f1b014"/>
+  <rect x="25" y="215" width="100" height="10" fill="#f1b014"/>
   <rect class="ink2" x="22" y="210" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
   <text x="22" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">TypeScript</text>
-  <text x="830" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">3.2%</text>
+  <text x="830" y="266" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">7.8%</text>
   <rect x="22" y="274" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="277" width="26" height="10" fill="#f1b014"/>
+  <rect x="25" y="277" width="62" height="10" fill="#f1b014"/>
   <rect class="ink3" x="22" y="272" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Rust</text>
-  <text x="830" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">3.2%</text>
+  <text x="22" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">CSS</text>
+  <text x="830" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">6.8%</text>
   <rect x="22" y="336" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="339" width="25" height="10" fill="#f1b014"/>
+  <rect x="25" y="339" width="54" height="10" fill="#f1b014"/>
   <rect class="ink4" x="22" y="334" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">CSS</text>
-  <text x="830" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">2.7%</text>
+  <text x="22" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Svelte</text>
+  <text x="830" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">1.8%</text>
   <rect x="22" y="398" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="401" width="22" height="10" fill="#f1b014"/>
+  <rect x="25" y="401" width="15" height="10" fill="#f1b014"/>
   <rect class="ink5" x="22" y="396" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="452" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">PowerShell</text>
-  <text x="830" y="452" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">1.0%</text>
+  <text x="22" y="452" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Rust</text>
+  <text x="830" y="452" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.7%</text>
   <rect x="22" y="460" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="463" width="8" height="10" fill="#f1b014"/>
+  <rect x="25" y="463" width="6" height="10" fill="#f1b014"/>
   <rect class="ink6" x="22" y="458" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Svelte</text>
-  <text x="830" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.7%</text>
+  <text x="22" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">PowerShell</text>
+  <text x="830" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.6%</text>
   <rect x="22" y="522" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="525" width="6" height="10" fill="#f1b014"/>
+  <rect x="25" y="525" width="5" height="10" fill="#f1b014"/>
   <rect class="ink7" x="22" y="520" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Batchfile</text>
-  <text x="830" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.2%</text>
+  <text x="22" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">WGSL</text>
+  <text x="830" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.1%</text>
   <rect x="22" y="584" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="587" width="2" height="10" fill="#f1b014"/>
+  <rect x="25" y="587" width="1" height="10" fill="#f1b014"/>
   <rect class="ink8" x="22" y="582" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
   <text x="22" y="638" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Shell</text>
-  <text x="830" y="638" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.1%</text>
+  <text x="830" y="638" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.0%</text>
   <rect x="22" y="646" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
   <rect x="25" y="649" width="1" height="10" fill="#f1b014"/>
   <rect class="ink9" x="22" y="644" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">TeX</text>
-  <text x="830" y="700" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.1%</text>
-  <rect x="22" y="708" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="711" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink10" x="22" y="706" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="762" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">WGSL</text>
-  <text x="830" y="762" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.1%</text>
-  <rect x="22" y="770" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="773" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink11" x="22" y="768" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="824" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Java</text>
-  <text x="830" y="824" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.0%</text>
-  <rect x="22" y="832" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="835" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink12" x="22" y="830" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="886" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">C#</text>
-  <text x="830" y="886" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.0%</text>
-  <rect x="22" y="894" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="897" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink13" x="22" y="892" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="948" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Ruby</text>
-  <text x="830" y="948" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.0%</text>
-  <rect x="22" y="956" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="959" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink14" x="22" y="954" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="1010" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">PHP</text>
-  <text x="830" y="1010" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.0%</text>
-  <rect x="22" y="1018" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="1021" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink15" x="22" y="1016" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="1072" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">Go</text>
-  <text x="830" y="1072" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.0%</text>
-  <rect x="22" y="1080" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="1083" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink16" x="22" y="1078" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
-  <text x="22" y="1134" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#526072">VBScript</text>
-  <text x="830" y="1134" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="end" fill="#2b538e">0.0%</text>
-  <rect x="22" y="1142" width="808" height="16" fill="#3f5670" stroke="#102948" stroke-width="2"/>
-  <rect x="25" y="1145" width="1" height="10" fill="#f1b014"/>
-  <rect class="ink17" x="22" y="1140" width="1.2" height="20" fill="#102948" fill-opacity="0.75"/>
   <style>
     @keyframes inkScan{0%{transform:translateX(0);opacity:0}10%{opacity:.85}90%{opacity:.85}100%{transform:translateX(806px);opacity:0}}
     .ink0{animation:inkScan 20s linear infinite;animation-delay:-0.0s}
@@ -152,14 +94,6 @@
     .ink7{animation:inkScan 20s linear infinite;animation-delay:-24.5s}
     .ink8{animation:inkScan 20s linear infinite;animation-delay:-28.0s}
     .ink9{animation:inkScan 20s linear infinite;animation-delay:-31.5s}
-    .ink10{animation:inkScan 20s linear infinite;animation-delay:-35.0s}
-    .ink11{animation:inkScan 20s linear infinite;animation-delay:-38.5s}
-    .ink12{animation:inkScan 20s linear infinite;animation-delay:-42.0s}
-    .ink13{animation:inkScan 20s linear infinite;animation-delay:-45.5s}
-    .ink14{animation:inkScan 20s linear infinite;animation-delay:-49.0s}
-    .ink15{animation:inkScan 20s linear infinite;animation-delay:-52.5s}
-    .ink16{animation:inkScan 20s linear infinite;animation-delay:-56.0s}
-    .ink17{animation:inkScan 20s linear infinite;animation-delay:-59.5s}
   </style>
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
@@ -167,7 +101,7 @@
       <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0.9 0.9 0 0"/>
     </filter>
   </defs>
-  <rect x="0" y="0" width="856" height="1204" filter="url(#grain)" opacity="0.06"/>
+  <rect x="0" y="0" width="856" height="708" filter="url(#grain)" opacity="0.06"/>
 
 </g>
 </svg>

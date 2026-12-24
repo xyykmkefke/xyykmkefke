@@ -14,8 +14,8 @@
   <circle cx="10.0" cy="154.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="182.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
   <circle cx="10.0" cy="210.0" r="2.5" fill="#faf7f0" stroke="#526072" stroke-width="1"/>
-  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#faf7f0" stroke="#102948" stroke-width="6">1932</text>
-  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#f1b014">1932</text>
+  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#faf7f0" stroke="#102948" stroke-width="6">2343</text>
+  <text x="804" y="30" font-family="Georgia,'Times New Roman',serif" font-size="20" font-weight="700" text-anchor="end" fill="#f1b014">2343</text>
   <line x1="22" y1="196" x2="770" y2="196" stroke="#d8d2c4" stroke-width="2"/>
   <style>
     @keyframes timeScan{to{transform:translateX(742.0px)}}
@@ -84,16 +84,16 @@
   <rect x="672" y="181" width="8" height="15" fill="#f1b014" fill-opacity="0.45" stroke="#102948" stroke-width="2"/>
   <polygon points="680,181 686,177 686,192 680,196" fill="#f1b014" fill-opacity="0.25" stroke="#102948" stroke-width="2"/>
   <polygon points="672,181 678,177 686,177 680,181" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
-  <rect class="wl46" x="674.9" y="187.4" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl46" x="674.9" y="187.5" width="2.2" height="2.0" fill="#102948"/>
   <rect x="686" y="192" width="8" height="4" fill="#3f5670"/>
-  <rect x="700" y="124" width="8" height="72" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
-  <polygon points="708,124 714,120 714,192 708,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
-  <polygon points="700,124 706,120 714,120 708,124" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
-  <rect class="wl48" x="702.9" y="134.2" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl48" x="702.9" y="146.6" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl48" x="702.9" y="159.0" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl48" x="702.9" y="171.4" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl48" x="702.9" y="183.8" width="2.2" height="2.0" fill="#102948"/>
+  <rect x="700" y="121" width="8" height="75" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
+  <polygon points="708,121 714,117 714,192 708,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
+  <polygon points="700,121 706,117 714,117 708,121" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
+  <rect class="wl48" x="702.9" y="131.5" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl48" x="702.9" y="144.5" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl48" x="702.9" y="157.5" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl48" x="702.9" y="170.5" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl48" x="702.9" y="183.5" width="2.2" height="2.0" fill="#102948"/>
   <rect x="714" y="78" width="8" height="118" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
   <polygon points="722,78 728,74 728,192 722,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
   <polygon points="714,78 720,74 728,74 722,78" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
@@ -104,34 +104,37 @@
   <rect class="wl49" x="716.9" y="151.4" width="2.2" height="2.0" fill="#102948"/>
   <rect class="wl49" x="716.9" y="166.9" width="2.2" height="2.0" fill="#102948"/>
   <rect class="wl49" x="716.9" y="182.3" width="2.2" height="2.0" fill="#102948"/>
-  <rect x="728" y="146" width="8" height="50" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
-  <polygon points="736,146 742,142 742,192 736,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
-  <polygon points="728,146 734,142 742,142 736,146" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
-  <rect class="wl50" x="730.9" y="153.7" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl50" x="730.9" y="160.3" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl50" x="730.9" y="166.9" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl50" x="730.9" y="173.5" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl50" x="730.9" y="180.1" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl50" x="730.9" y="186.7" width="2.2" height="2.0" fill="#102948"/>
-  <rect x="742" y="131" width="8" height="65" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
-  <polygon points="750,131 756,127 756,192 750,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
-  <polygon points="742,131 748,127 756,127 750,131" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
-  <rect class="wl51" x="744.9" y="139.1" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl51" x="744.9" y="146.9" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl51" x="744.9" y="154.8" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl51" x="744.9" y="162.6" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl51" x="744.9" y="170.4" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl51" x="744.9" y="178.3" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl51" x="744.9" y="186.1" width="2.2" height="2.0" fill="#102948"/>
-  <rect x="756" y="152" width="8" height="44" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
-  <polygon points="764,152 770,148 770,192 764,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
-  <polygon points="756,152 762,148 770,148 764,152" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
-  <rect class="wl52" x="758.9" y="164.2" width="2.2" height="2.0" fill="#102948"/>
-  <rect class="wl52" x="758.9" y="181.4" width="2.2" height="2.0" fill="#102948"/>
-  <line x1="760.0" y1="143" x2="760.0" y2="152" stroke="#102948" stroke-width="1.5"/>
-  <rect class="beacon" x="758.4" y="140" width="3.2" height="3.2" fill="#2b538e"/>
+  <rect x="728" y="149" width="8" height="47" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
+  <polygon points="736,149 742,145 742,192 736,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
+  <polygon points="728,149 734,145 742,145 736,149" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
+  <rect class="wl50" x="730.9" y="156.2" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl50" x="730.9" y="162.4" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl50" x="730.9" y="168.5" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl50" x="730.9" y="174.7" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl50" x="730.9" y="180.8" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl50" x="730.9" y="186.9" width="2.2" height="2.0" fill="#102948"/>
+  <rect x="742" y="135" width="8" height="61" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
+  <polygon points="750,135 756,131 756,192 750,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
+  <polygon points="742,135 748,131 756,131 750,135" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
+  <rect class="wl51" x="744.9" y="142.3" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="149.6" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="157.0" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="164.3" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="171.7" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="179.0" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl51" x="744.9" y="186.3" width="2.2" height="2.0" fill="#102948"/>
+  <rect x="756" y="139" width="8" height="57" fill="#f1b014" fill-opacity="1.00" stroke="#102948" stroke-width="2"/>
+  <polygon points="764,139 770,135 770,192 764,196" fill="#f1b014" fill-opacity="0.55" stroke="#102948" stroke-width="2"/>
+  <polygon points="756,139 762,135 770,135 764,139" fill="#faf7f0" stroke="#102948" stroke-width="2"/>
+  <rect class="wl52" x="758.9" y="147.4" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl52" x="758.9" y="156.9" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl52" x="758.9" y="166.3" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl52" x="758.9" y="175.8" width="2.2" height="2.0" fill="#102948"/>
+  <rect class="wl52" x="758.9" y="185.3" width="2.2" height="2.0" fill="#102948"/>
+  <line x1="760.0" y1="130" x2="760.0" y2="139" stroke="#102948" stroke-width="1.5"/>
+  <rect class="beacon" x="758.4" y="127" width="3.2" height="3.2" fill="#2b538e"/>
   <rect class="timeScan" x="28" y="52" width="2" height="144" fill="#f1b014" fill-opacity="0.7"/>
-  <text x="24" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#d8d2c4">53 weeks · 1932 contributions</text>
+  <text x="24" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#d8d2c4">53 weeks · 2343 contributions</text>
   <defs>
     <filter id="grain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="7"/>
